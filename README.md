@@ -10,7 +10,7 @@ This repository accompanies the survey:
 
 > **Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks**<br>
 > Binay Kumar Singh, Niels Da Vitoria Lobo · University of Central Florida<br>
-> *UrbanState Workshop at WACV 2027* · [Paper https://openaccess.thecvf.com/content/WACV2027W/UrbanState/papers/Singh_Urban_State_Representation_for_Autonomous_Mobility_A_Survey_of_Multimodal_WACVW_2027_paper.pdf · [Supplementary](supplementary/supplementary.pdf) · [BibTeX](#citation)
+> *UrbanState Workshop at WACV 2027* · [Paper -> https://openaccess.thecvf.com/content/WACV2027W/UrbanState/papers/Singh_Urban_State_Representation_for_Autonomous_Mobility_A_Survey_of_Multimodal_WACVW_2027_paper.pdf ]· [Supplementary](supplementary/supplementary.pdf) · [BibTeX](#citation)
 
 <p align="center">
   <a href="assets/usr_taxonomy.pdf"><img src="assets/usr_taxonomy.png" width="100%" alt="Figure 1: Taxonomy of Urban State Representation"></a>
