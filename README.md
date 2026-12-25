@@ -267,18 +267,14 @@ python3 supplementary/code/usr5.py
 If you find this survey or repository useful, please cite:
 
 ```bibtex
-@inproceedings{singh2027usr,
-  title         = {Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks},
-  author        = {Singh, Binay Kumar and Da Vitoria Lobo, Niels},
-  booktitle     = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)},
-  year          = {2027},
-  eprint        = {2611.28129},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CV},
-  doi           = {10.48550/arXiv.2611.28129},
-  url           = {https://arxiv.org/abs/2611.28129}
+@InProceedings{Singh_2027_WACV,
+    author    = {Singh, Binay Kumar and Da Vitoria Lobo, Niels},
+    title     = {Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops},
+    month     = {January},
+    year      = {2027},
+    pages     = {2741-2752}
 }
-
 ```
 
 ## Contributing
